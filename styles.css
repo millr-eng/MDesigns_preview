@@ -602,3 +602,23 @@ details p { margin: 10px 0 0; color: var(--muted); }
     .contactbox,
     .card { padding: 24px; }
 }
+
+
+/* ===== 16. PRICING ===== */
+
+.price small {
+    font-size: .8rem;
+    font-weight: 500;
+    color: var(--muted);
+}
+
+.price-card .price { margin-bottom: 0 !important; }
+
+.price-unit {
+    margin: 0 0 12px !important;
+    font-size: .85rem !important;
+    color: var(--muted);
+}
+
+.card .price,
+.panel .price { font-size: 1.6rem; line-height: 1.2; }
