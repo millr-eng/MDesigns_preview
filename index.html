@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en-GB">
 
@@ -6,562 +5,282 @@
     <meta charset="utf-8">
 
     <!-- =====================================================
-         M DESIGNS & DRAFTING — HOME PAGE (index.html)
+         M DESIGNS & DRAFTING — index.html
          =====================================================
+         HOW TO EDIT
+         - Use Ctrl+F to find a section banner below.
+         - Change the words between the tags; keep the class names.
+         - Colours and fonts live in styles.css (section 1).
 
-         HOW TO EDIT THIS PAGE
-
-         - Use Ctrl+F to find the section you want to edit.
-         - Change the text between the HTML tags.
-         - Keep the existing class names and HTML structure.
-
-         SECTIONS:
-         0. Page settings
-         1. Header & menu
-         2. Hero / main introduction
-         3. Trust bar
-         4. Services
-         5. Who it is for
-         6. How it works
-         7. Call to action
-         8. Footer
+         SECTIONS ON THIS PAGE
+           HERO
+           SERVICES
+           ABOUT ME
+           HOW IT WORKS
+           CONTACT BAND
     ====================================================== -->
 
-
-    <!-- ===== 0. PAGE SETTINGS ===== -->
-
-    <title>CAD Drafting &amp; 3D Modelling in Essex | M Designs &amp; Drafting</title>
-
-    <meta name="description" content="Independent CAD drafting and 3D modelling for construction and mechanical projects in Colchester and Essex.">
+    <title>CAD Drafting &amp; 3D Modelling in Colchester, Essex | M Designs</title>
+    <meta name="description" content="Independent CAD drafting and 3D modelling for construction and mechanical projects. Drawing amendments, PDF to CAD, fabrication drawings and SketchUp models in Colchester and Essex.">
 
     <meta property="og:type" content="website">
-    <meta property="og:title" content="CAD Drafting &amp; 3D Modelling in Essex">
-    <meta property="og:description" content="Independent CAD drafting and 3D modelling for construction and mechanical projects in Colchester and Essex.">
+    <meta property="og:title" content="CAD Drafting &amp; 3D Modelling in Colchester, Essex | M Designs">
+    <meta property="og:description" content="Independent CAD drafting and 3D modelling for construction and mechanical projects. Drawing amendments, PDF to CAD, fabrication drawings and SketchUp models in Colchester and Essex.">
     <meta property="og:url" content="https://m-designs.uk/">
 
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#101f31">
-
+    <meta name="theme-color" content="#142130">
     <link rel="canonical" href="https://m-designs.uk/">
-    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+
+    <!-- Font: Inter (Google Fonts) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+
     <link rel="stylesheet" href="styles.css">
-
-
-    <!-- ===== HEADING SIZES ===== -->
-
-    <style>
-
-        /* Main homepage title */
-        .hero h1 {
-            font-size: clamp(2.1rem, 3.6vw, 3.3rem);
-        }
-
-        /* Section headings */
-        h2 {
-            font-size: clamp(1.8rem, 3.06vw, 2.7rem);
-        }
-
-        /* Main homepage photograph */
-        .hero-visual img {
-            display: block;
-            width: 100%;
-            height: auto;
-        }
-
-    </style>
-
     <script defer src="script.js"></script>
-
 </head>
-
 
 <body>
 
-    <!-- Accessibility: skip to main content -->
-
     <a href="#main"
-       style="position:absolute; top:-70px; left:20px; background:white; color:black; z-index:10"
+       style="position:absolute; top:-70px; left:20px; background:white; color:black; z-index:20"
        onfocus="this.style.top='12px'"
-       onblur="this.style.top='-70px'">
-        Skip to content
-    </a>
+       onblur="this.style.top='-70px'">Skip to content</a>
 
 
-    <!-- ===================================================== -->
-    <!-- ===== 1. HEADER & MENU                          ===== -->
-    <!-- ===================================================== -->
-
+    <!-- ===== HEADER & MENU ===== -->
     <header class="top">
-
         <div class="container">
 
             <a href="index.html" class="brand">
-                M DESIGNS <span>&amp; Drafting Services</span>
+                <span class="brand-mark">M</span>
+                <span class="brand-name">M Designs<small>Drafting &amp; 3D modelling</small></span>
             </a>
 
-            <button type="button"
-                    class="menu"
-                    aria-expanded="false"
-                    aria-label="Toggle navigation">
-
-                Menu ☰
-
-            </button>
+            <button type="button" class="menu" aria-expanded="false" aria-label="Toggle navigation">Menu ☰</button>
 
             <nav class="nav" aria-label="Main navigation">
-
                 <a href="index.html" class="active">Home</a>
                 <a href="services.html">Services</a>
                 <a href="pricing.html">Pricing</a>
                 <a href="work.html">Work</a>
                 <a href="about.html">About</a>
                 <a href="contact.html" class="navcta">Request a quote</a>
-
             </nav>
 
         </div>
-
     </header>
 
 
     <main id="main">
 
-
-        <!-- ===================================================== -->
-        <!-- ===== 2. HERO / MAIN INTRODUCTION              ===== -->
-        <!-- ===================================================== -->
-
+        <!-- ===== HERO ===== -->
         <section class="hero">
-
-            <div class="container hero-inner">
-
-
-                <!-- LEFT SIDE: MAIN TITLE AND INTRODUCTION -->
-
-                <div>
-
-                    <p class="eyebrow">
-                        Independent CAD drafting · Colchester, Essex
-                    </p>
-
-                    <h1>
-                        Professional CAD Drafting &amp; 3D Modelling Services.
-                    </h1>
-
-                    <p class="lead">
-
-                        2D CAD drawings, drawing amendments, fabrication drawings
-                        and 3D models for construction and mechanical projects.
-
-                    </p>
-
-                    <div class="actions">
-
-                        <a href="contact.html" class="btn">
-                            Request a quote →
-                        </a>
-
-                        <a href="services.html" class="btn ghost">
-                            View services
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <!-- RIGHT SIDE: MAIN HOMEPAGE PHOTOGRAPH -->
-                <!-- Change the filename below to replace the main image -->
-
-                <div class="hero-visual">
-
-                    <img src="assets/Main.jpg"
-                         alt="Technical engineering drawings being reviewed with a pencil"
-                         fetchpriority="high">
-
-                </div>
-
-
-            </div>
-
-        </section>
-
-
-        <!-- ===================================================== -->
-        <!-- ===== 3. TRUST BAR                              ===== -->
-        <!-- ===================================================== -->
-
-        <div class="trust">
-
             <div class="container">
 
-                <span>✓ Construction &amp; mechanical experience</span>
-                <span>✓ Fixed quotes</span>
-                <span>✓ Based in Colchester</span>
+                <span class="eyebrow">Independent CAD drafting · Colchester, Essex</span>
 
-            </div>
+                <h1>CAD drafting and 3D modelling for construction and mechanical projects</h1>
 
-        </div>
-
-
-        <!-- ===================================================== -->
-        <!-- ===== 4. SERVICES                               ===== -->
-        <!-- ===================================================== -->
-
-        <section class="section">
-
-            <div class="container">
-
-                <div class="section-head">
-
-                    <p class="eyebrow">Services</p>
-
-                    <h2>What I do</h2>
-
-                </div>
-
-
-                <div class="cards">
-
-
-                    <!-- SERVICE CARD 1 -->
-
-                    <article class="card">
-
-                        <div class="number">01</div>
-
-                        <h3>Drawing amendments</h3>
-
-                        <p>
-
-                            Updates to existing drawings from your mark-ups.
-
-                        </p>
-
-                    </article>
-
-
-                    <!-- SERVICE CARD 2 -->
-
-                    <article class="card">
-
-                        <div class="number">02</div>
-
-                        <h3>Sketch / PDF to CAD</h3>
-
-                        <p>
-
-                            Sketches, measurements and PDFs redrawn as editable CAD files.
-
-                        </p>
-
-                    </article>
-
-
-                    <!-- SERVICE CARD 3 -->
-
-                    <article class="card">
-
-                        <div class="number">03</div>
-
-                        <h3>Fabrication &amp; 3D models</h3>
-
-                        <p>
-
-                            Workshop drawings and SketchUp models.
-
-                        </p>
-
-                    </article>
-
-
-                </div>
-
+                <p class="lead">
+                    I'm Luke, an engineer offering 2D CAD drawings, drawing amendments,
+                    fabrication drawings and 3D models for small businesses and teams
+                    across Essex.
+                </p>
 
                 <div class="actions">
-
-                    <a href="services.html" class="btn">
-                        All services →
-                    </a>
-
+                    <a href="contact.html" class="btn">Request a quote →</a>
+                    <a href="services.html" class="btn outline">View services</a>
                 </div>
 
+                <ul class="chips">
+                    <li>AutoCAD · DWG &amp; DXF</li>
+                    <li>SketchUp 3D models</li>
+                    <li>Fixed quotes</li>
+                    <li>Construction &amp; mechanical</li>
+                </ul>
 
             </div>
-
         </section>
 
 
-        <!-- ===================================================== -->
-        <!-- ===== 5. WHO IT IS FOR                          ===== -->
-        <!-- ===================================================== -->
-
-        <section class="section alt">
-
-            <div class="container grid2">
-
-
-                <!-- LEFT COLUMN -->
-
-                <div>
-
-                    <p class="eyebrow">Who I work with</p>
-
-                    <h2>
-                        Small businesses and busy teams
-                    </h2>
-
-                    <p class="muted">
-
-                        For firms that need drawings done without taking on
-                        a full-time CAD technician.
-
-                    </p>
-
-                    <ul class="ticks">
-
-                        <li>Fabricators and engineering workshops</li>
-
-                        <li>Builders and contractors</li>
-
-                        <li>Architects and consultancies</li>
-
-                        <li>Small businesses and traders</li>
-
-                    </ul>
-
-                </div>
-
-
-                <!-- RIGHT COLUMN -->
-
-                <div class="band">
-
-                    <h3>Working with me</h3>
-
-                    <ul class="ticks">
-
-                        <li>You deal directly with me</li>
-
-                        <li>Fixed quote before work starts</li>
-
-                        <li>PDF, DWG, DXF or 3D model files</li>
-
-                    </ul>
-
-                    <a class="btn" href="contact.html">
-                        Get in touch →
-                    </a>
-
-                </div>
-
-
-            </div>
-
-        </section>
-
-
-        <!-- ===================================================== -->
-        <!-- ===== 6. HOW IT WORKS                           ===== -->
-        <!-- ===================================================== -->
-
-        <section class="section">
-
+        <!-- ===== SERVICES ===== -->
+        <section class="section sand">
             <div class="container">
 
                 <div class="section-head">
-
-                    <p class="eyebrow">Process</p>
-
-                    <h2>How it works</h2>
-
+                    <span class="eyebrow">Services</span>
+                    <h2>What I can help with</h2>
                 </div>
 
+                <div class="grid three">
+                    <article class="card">
+                        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.1 2.1 0 0 1 3 3L12 15l-4 1 1-4z"/></svg></div>
+                        <h3>Drawing amendments</h3>
+                        <p>Existing drawings updated from your mark-ups, reissued as PDF and DWG.</p>
+                    </article>
+                    <article class="card">
+                        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><path d="M7 12l3-3 2 2 4-4"/></svg></div>
+                        <h3>Sketch &amp; PDF to CAD</h3>
+                        <p>Hand sketches, site measurements and old PDFs redrawn as editable CAD.</p>
+                    </article>
+                    <article class="card">
+                        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h16M4 20h16M12 4v16M8 4v3M16 4v3M8 20v-3M16 20v-3"/></svg></div>
+                        <h3>Fabrication drawings</h3>
+                        <p>Workshop drawings for steelwork, brackets, frames and components.</p>
+                    </article>
+                    <article class="card">
+                        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="1.5"/><path d="M3 11h8V3M11 21v-6h10M15 11h6"/></svg></div>
+                        <h3>General arrangements</h3>
+                        <p>Plans and layouts for sites, buildings, plant, pipework and equipment.</p>
+                    </article>
+                    <article class="card">
+                        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5l8.5 4.75v9.5L12 21.5l-8.5-4.75v-9.5z"/><path d="M12 21.5V12M3.5 7.25L12 12l8.5-4.75"/></svg></div>
+                        <h3>3D modelling</h3>
+                        <p>SketchUp models of layouts, components and installations.</p>
+                    </article>
+                    <article class="card">
+                        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="6" rx="1"/><path d="M10 9v3h4V9M12 12v2"/><path d="M6 21h12M8 21v-3.5h8V21"/></svg></div>
+                        <h3>Prototyping &amp; 3D printing</h3>
+                        <p>Print-ready models and one-off prototypes.</p>
+                    </article>
+                </div>
 
-                <div class="steps">
-
-
-                    <!-- STEP 1 -->
-
-                    <div class="step">
-
-                        <h3>Send your information</h3>
-
-                        <p>
-
-                            A sketch, photo, PDF or CAD file.
-
-                        </p>
-
-                    </div>
-
-
-                    <!-- STEP 2 -->
-
-                    <div class="step">
-
-                        <h3>Receive a quote</h3>
-
-                        <p>
-
-                            Price and delivery date.
-
-                        </p>
-
-                    </div>
-
-
-                    <!-- STEP 3 -->
-
-                    <div class="step">
-
-                        <h3>Drawing produced</h3>
-
-                        <p>
-
-                            Drawn and checked against your information.
-
-                        </p>
-
-                    </div>
-
-
-                    <!-- STEP 4 -->
-
-                    <div class="step">
-
-                        <h3>Files delivered</h3>
-
-                        <p>
-
-                            PDF, DWG, DXF or 3D model.
-
-                        </p>
-
-                    </div>
-
-
+                <div class="actions" style="justify-content:center">
+                    <a href="services.html" class="link">See all services →</a>
                 </div>
 
             </div>
-
         </section>
 
 
-        <!-- ===================================================== -->
-        <!-- ===== 7. CALL TO ACTION                         ===== -->
-        <!-- ===================================================== -->
-
-        <section class="cta">
-
-            <div class="container grid2">
+        <!-- ===== ABOUT ME ===== -->
+        <section class="section">
+            <div class="container split">
 
                 <div>
+                    <span class="eyebrow">About me</span>
 
-                    <p class="eyebrow">Contact</p>
+                    <div class="intro-name">
+                        <div class="avatar" aria-hidden="true">L</div>
+                        <div>
+                            <strong>Luke</strong>
+                            <span>Engineer and CAD designer, Colchester</span>
+                        </div>
+                    </div>
 
-                    <h2>
-                        Need a drawing?
-                    </h2>
+                    <h2>A bit about me</h2>
 
                     <p>
-
-                        Send your sketch, PDF or drawing and I'll reply with a quote.
-
+                        I'm a project engineer in UK water and wastewater construction,
+                        working mainly on mechanical plant and pipework. Alongside that,
+                        I run M Designs to help smaller firms with their drawing work.
                     </p>
 
+                    <p>
+                        When you send me a job, I draw it myself and you deal with me
+                        from start to finish.
+                    </p>
+
+                    <a href="about.html" class="link">More about me →</a>
                 </div>
 
-
-                <div class="actions">
-
-                    <a class="btn light" href="contact.html">
-                        Request a quote →
-                    </a>
-
+                <div class="panel">
+                    <h3>Working with me</h3>
+                    <ul class="ticks">
+                        <li>You deal directly with me</li>
+                        <li>Fixed quote before I start</li>
+                        <li>Drawings checked before issue</li>
+                        <li>PDF, DWG, DXF or SketchUp files</li>
+                    </ul>
                 </div>
 
             </div>
-
         </section>
 
+
+        <!-- ===== HOW IT WORKS ===== -->
+        <section class="section sand">
+            <div class="container">
+
+                <div class="section-head">
+                    <span class="eyebrow">How it works</span>
+                    <h2>Four simple steps</h2>
+                </div>
+
+                <div class="grid four">
+                    <article class="card step">
+                        <span class="step-num">01</span>
+                        <h3>Send your information</h3>
+                        <p>A sketch, photo, PDF or CAD file.</p>
+                    </article>
+                    <article class="card step">
+                        <span class="step-num">02</span>
+                        <h3>Get a quote</h3>
+                        <p>A fixed price and delivery date.</p>
+                    </article>
+                    <article class="card step">
+                        <span class="step-num">03</span>
+                        <h3>I draw and check</h3>
+                        <p>Every drawing is checked against your information.</p>
+                    </article>
+                    <article class="card step">
+                        <span class="step-num">04</span>
+                        <h3>Receive your files</h3>
+                        <p>PDF, DWG, DXF or SketchUp.</p>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ===== CONTACT BAND ===== -->
+        <section class="cta">
+            <div class="container">
+                <div>
+                    <h2>Need a drawing?</h2>
+                    <p>Send me your sketch, PDF or drawing and I'll reply with a quote.</p>
+                </div>
+                <div class="actions">
+                    <a class="btn" href="contact.html">Request a quote →</a>
+                </div>
+            </div>
+        </section>
 
     </main>
 
 
-    <!-- ===================================================== -->
-    <!-- ===== 8. FOOTER                                 ===== -->
-    <!-- ===================================================== -->
-
+    <!-- ===== FOOTER ===== -->
     <footer class="footer">
-
         <div class="container footer-inner">
 
-
-            <!-- COLUMN 1: BUSINESS INFORMATION -->
-
             <div>
-
-                <strong>M Designs &amp; Drafting Services</strong>
-
-                <p>
-
-                    Independent CAD drafting and 3D modelling.<br>
-                    Based in Colchester. Supporting Essex and nearby areas.
-
-                </p>
-
-                <small>
-
-                    © <span id="year">2026</span> M Designs &amp; Drafting.
-
-                </small>
-
+                <strong>M Designs &amp; Drafting</strong>
+                <p>Independent CAD drafting and 3D modelling by Luke.<br>
+                   Based in Colchester, supporting Essex and Suffolk.</p>
+                <p style="margin-top:14px"><small>© <span id="year">2026</span> M Designs &amp; Drafting</small></p>
             </div>
 
-
-            <!-- COLUMN 2: NAVIGATION LINKS -->
-
             <div>
-
-                <strong>Explore</strong>
-
+                <strong>Pages</strong>
                 <p>
-
                     <a href="services.html">Services</a> ·
                     <a href="pricing.html">Pricing</a> ·
                     <a href="work.html">Work</a><br>
                     <a href="about.html">About</a> ·
                     <a href="contact.html">Contact</a>
-
                 </p>
-
             </div>
-
-
-            <!-- COLUMN 3: CONTACT EMAIL -->
 
             <div>
-
-                <strong>Start with a drawing</strong>
-
-                <p>
-
-                    <a href="mailto:Mdesigns.engineering@gmail.com">
-
-                        Mdesigns.engineering@gmail.com
-
-                    </a>
-
-                </p>
-
+                <strong>Email</strong>
+                <p><a href="mailto:Mdesigns.engineering@gmail.com">Mdesigns.engineering@gmail.com</a></p>
             </div>
 
-
         </div>
-
     </footer>
-
 
 </body>
 
