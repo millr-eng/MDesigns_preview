@@ -606,19 +606,15 @@ details p { margin: 10px 0 0; color: var(--muted); }
 
 /* ===== 16. PRICING ===== */
 
-.price small {
-    font-size: .8rem;
-    font-weight: 500;
-    color: var(--muted);
-}
-
-.price-card .price { margin-bottom: 0 !important; }
-
-.price-unit {
+/* Small label under each service title, e.g. "Quoted per drawing" */
+.quote-tag {
+    display: inline-block;
     margin: 0 0 12px !important;
-    font-size: .85rem !important;
-    color: var(--muted);
+    padding: 4px 12px;
+    border-radius: 50px;
+    background: var(--cream);
+    border: 1px solid var(--line);
+    color: var(--copper) !important;
+    font-size: .8rem !important;
+    font-weight: 600;
 }
-
-.card .price,
-.panel .price { font-size: 1.6rem; line-height: 1.2; }
