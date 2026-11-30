@@ -11,15 +11,18 @@
 /* ===== 1. COLOURS, FONT AND SIZES ===== */
 
 :root {
-    --navy:       #1d2c3b;   /* header text, icon tiles, headings   */
-    --navy-deep:  #142130;   /* hero, contact band and footer       */
-    --amber:      #e4962a;   /* buttons and small highlights        */
-    --amber-dark: #c77d17;   /* button hover                        */
-    --sand:       #f6f3ee;   /* alternate section background        */
-    --white:      #ffffff;
-    --ink:        #26303a;   /* main text                           */
-    --muted:      #5d6874;   /* secondary text                      */
-    --line:       #e6e1d8;   /* card borders                        */
+    --navy:         #17303d;   /* headings, icon tiles, hero and footer */
+    --navy-band:    #1b3a48;   /* contact band                          */
+    --blue:         #1e4555;   /* main buttons                          */
+    --copper:       #984e32;   /* small labels on light backgrounds     */
+    --copper-light: #efab89;   /* small labels on dark backgrounds      */
+    --accent:       #c47550;   /* ticks, step numbers, icon base        */
+    --cream:        #f7f6f2;   /* alternate section background          */
+    --white:        #ffffff;
+    --ink:          #192a31;   /* main text                             */
+    --muted:        #52636a;   /* secondary text                        */
+    --light-text:   #d0dde0;   /* text on dark backgrounds              */
+    --line:         #dce2e1;   /* card borders                          */
 
     --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     --max-width: 1140px;
@@ -48,7 +51,7 @@ a { color: inherit; }
 
 a:focus-visible,
 button:focus-visible {
-    outline: 3px solid var(--amber);
+    outline: 3px solid var(--accent);
     outline-offset: 3px;
 }
 
@@ -75,7 +78,7 @@ p { margin: 0 0 1em; }
 
 .muted { color: var(--muted); }
 
-/* Small amber label above headings */
+/* Small copper label above headings */
 .eyebrow {
     display: block;
     margin: 0 0 10px;
@@ -83,7 +86,7 @@ p { margin: 0 0 1em; }
     font-weight: 700;
     letter-spacing: .14em;
     text-transform: uppercase;
-    color: var(--amber-dark);
+    color: var(--copper);
 }
 
 
@@ -102,28 +105,41 @@ p { margin: 0 0 1em; }
     gap: .5rem;
     padding: 13px 24px;
     border-radius: 8px;
-    border: 1px solid var(--amber);
-    background: var(--amber);
-    color: var(--navy-deep);
+    border: 1px solid var(--blue);
+    background: var(--blue);
+    color: var(--white);
     font-weight: 600;
     text-decoration: none;
     transition: background .15s, border-color .15s;
 }
 
-.btn:hover { background: var(--amber-dark); border-color: var(--amber-dark); }
+.btn:hover { background: var(--navy); border-color: var(--navy); }
+
+/* Light button (used on dark backgrounds) */
+.hero .btn,
+.cta .btn,
+.contactbox .btn {
+    background: var(--cream);
+    border-color: var(--cream);
+    color: var(--navy);
+}
+
+.hero .btn:hover,
+.cta .btn:hover,
+.contactbox .btn:hover { background: #dbe4e3; border-color: #dbe4e3; }
 
 /* Outline button (used on dark backgrounds) */
 .btn.outline {
-    background: transparent;
-    border-color: rgba(255, 255, 255, .55);
-    color: var(--white);
+    background: transparent !important;
+    border-color: #a8babe !important;
+    color: var(--cream) !important;
 }
 
-.btn.outline:hover { background: rgba(255, 255, 255, .08); }
+.btn.outline:hover { background: #294a58 !important; }
 
 /* Text link with arrow */
 .link {
-    color: var(--amber-dark);
+    color: var(--copper);
     font-weight: 600;
     text-decoration: none;
 }
@@ -168,7 +184,7 @@ p { margin: 0 0 1em; }
     color: var(--white);
     font-weight: 700;
     font-size: 1.15rem;
-    box-shadow: inset 0 -4px 0 var(--amber);
+    box-shadow: inset 0 -4px 0 var(--accent);
 }
 
 .brand-name {
@@ -201,18 +217,18 @@ p { margin: 0 0 1em; }
 }
 
 .nav a:hover,
-.nav a.active { color: var(--amber-dark); }
+.nav a.active { color: var(--copper); }
 
 .nav .navcta {
     padding: 10px 18px;
     border-radius: 8px;
-    background: var(--amber);
-    color: var(--navy-deep);
+    background: var(--navy);
+    color: var(--white);
     font-weight: 600;
 }
 
 .nav .navcta:hover,
-.nav .navcta.active { background: var(--amber-dark); color: var(--navy-deep); }
+.nav .navcta.active { background: var(--blue); color: var(--white); }
 
 /* Mobile menu button (hidden on desktop) */
 .menu {
@@ -233,23 +249,28 @@ p { margin: 0 0 1em; }
     position: relative;
     overflow: hidden;
     padding: 96px 0 88px;
-    color: #d5dde5;
+    color: var(--light-text);
+    background: var(--navy);
+}
+
+/* Home page: faint photo behind the title.
+   To change the photo, replace assets/hero-bg.jpg.
+   To make it stronger or fainter, change the .86 / .72 values. */
+.hero.photo {
     background:
-        radial-gradient(circle at 85% 20%, rgba(228, 150, 42, .14), transparent 38%),
-        linear-gradient(rgba(255, 255, 255, .045) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, .045) 1px, transparent 1px),
-        var(--navy-deep);
-    background-size: auto, 32px 32px, 32px 32px, auto;
+        linear-gradient(90deg, rgba(23, 48, 61, .96) 0%, rgba(23, 48, 61, .86) 55%, rgba(23, 48, 61, .72) 100%),
+        url("assets/hero-bg.jpg") center 40% / cover no-repeat,
+        var(--navy);
 }
 
 .hero h1 { color: var(--white); max-width: 760px; }
 
-.hero .eyebrow { color: var(--amber); }
+.hero .eyebrow { color: var(--copper-light); }
 
 .hero .lead {
     max-width: 640px;
     font-size: 1.12rem;
-    color: #c9d3dc;
+    color: var(--light-text);
 }
 
 /* Smaller hero for inner pages */
@@ -258,7 +279,7 @@ p { margin: 0 0 1em; }
 .breadcrumb {
     margin-bottom: 18px;
     font-size: .85rem;
-    color: #9fb0bf;
+    color: #a8babe;
 }
 
 .breadcrumb a { color: inherit; }
@@ -278,7 +299,7 @@ p { margin: 0 0 1em; }
     border: 1px solid rgba(255, 255, 255, .22);
     border-radius: 50px;
     font-size: .85rem;
-    color: #dfe6ec;
+    color: var(--light-text);
 }
 
 
@@ -286,7 +307,7 @@ p { margin: 0 0 1em; }
 
 .section { padding: 88px 0; }
 
-.section.sand { background: var(--sand); }
+.section.alt { background: var(--cream); }
 
 /* Centred heading block at the top of a section */
 .section-head {
@@ -322,7 +343,7 @@ p { margin: 0 0 1em; }
 
 .card .link { display: inline-block; margin-top: 16px; font-size: .92rem; }
 
-/* Navy icon tile with amber base */
+/* Navy icon tile with copper base */
 .icon {
     display: grid;
     place-items: center;
@@ -330,7 +351,7 @@ p { margin: 0 0 1em; }
     height: 48px;
     border-radius: 10px;
     background: var(--navy);
-    box-shadow: inset 0 -4px 0 var(--amber);
+    box-shadow: inset 0 -4px 0 var(--accent);
 }
 
 .icon svg {
@@ -356,7 +377,7 @@ p { margin: 0 0 1em; }
     display: block;
     font-size: 1.6rem;
     font-weight: 700;
-    color: var(--amber);
+    color: var(--accent);
     line-height: 1;
 }
 
@@ -378,11 +399,11 @@ p { margin: 0 0 1em; }
 .panel {
     padding: 32px;
     border-radius: var(--radius);
-    background: var(--sand);
+    background: var(--cream);
     border: 1px solid var(--line);
 }
 
-.section.sand .panel { background: var(--white); }
+.section.alt .panel { background: var(--white); }
 
 .panel h3 { margin-bottom: 14px; }
 
@@ -405,36 +426,10 @@ p { margin: 0 0 1em; }
     top: 13px;
     width: 16px;
     height: 9px;
-    border-left: 2.5px solid var(--amber);
-    border-bottom: 2.5px solid var(--amber);
+    border-left: 2.5px solid var(--accent);
+    border-bottom: 2.5px solid var(--accent);
     transform: rotate(-45deg);
 }
-
-/* Personal intro (photo-free initials badge) */
-.intro-name {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    margin-bottom: 22px;
-}
-
-.avatar {
-    display: grid;
-    place-items: center;
-    flex: none;
-    width: 64px;
-    height: 64px;
-    border-radius: 50%;
-    background: var(--navy);
-    color: var(--white);
-    font-size: 1.5rem;
-    font-weight: 700;
-    box-shadow: 0 0 0 4px var(--white), 0 0 0 6px var(--amber);
-}
-
-.intro-name strong { display: block; font-size: 1.1rem; color: var(--navy); }
-.intro-name span { color: var(--muted); font-size: .95rem; }
-
 
 /* ===== 9. TABLE (what you send / what you get) ===== */
 
@@ -490,8 +485,8 @@ details p { margin: 10px 0 0; color: var(--muted); }
 .contactbox {
     padding: 32px;
     border-radius: var(--radius);
-    background: var(--navy-deep);
-    color: #d5dde5;
+    background: var(--navy);
+    color: var(--light-text);
 }
 
 .contactbox h3 { color: var(--white); }
@@ -501,22 +496,22 @@ details p { margin: 10px 0 0; color: var(--muted); }
     margin: 6px 0 18px;
     font-size: 1.15rem;
     font-weight: 600;
-    color: var(--amber);
+    color: var(--copper-light);
     overflow-wrap: anywhere;
     user-select: all;
 }
 
 .note { font-size: .88rem; color: var(--muted); }
 
-.contactbox .note { color: #9fb0bf; margin-top: 14px; }
+.contactbox .note { color: #a8babe; margin-top: 14px; }
 
 
 /* ===== 12. CALL TO ACTION BAND ===== */
 
 .cta {
     padding: 64px 0;
-    background: var(--navy);
-    color: #d5dde5;
+    background: var(--navy-band);
+    color: var(--light-text);
 }
 
 .cta .container {
@@ -538,8 +533,8 @@ details p { margin: 10px 0 0; color: var(--muted); }
 
 .footer {
     padding: 48px 0;
-    background: var(--navy-deep);
-    color: #aebccb;
+    background: var(--navy);
+    color: var(--light-text);
     font-size: .93rem;
 }
 
@@ -552,7 +547,9 @@ details p { margin: 10px 0 0; color: var(--muted); }
 
 .footer strong { display: block; margin-bottom: 8px; color: var(--white); }
 
-.footer a { color: #dfe6ec; }
+.footer a { color: var(--cream); }
+
+.footer a:hover { color: var(--copper-light); }
 
 .footer p { margin: 0; }
 
